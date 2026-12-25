@@ -1,6 +1,6 @@
 # Part 13: Operating Systems (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Operating System`, `Linux Terminal`, `File System`, `CPU`, `RAM`, `Multitasking`, এবং `Permissions & Shell Scripting` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Operating System`, `Linux Terminal`, `File System`, `CPU`, `RAM`, `Permissions`, `Shell Scripting`, এবং `SSD, Boot Process & Virtual Machines` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -8,3 +8,4 @@
 - **Lesson 02:** [Linux, Terminal ও File System](03-linux-from-zero/lesson-02-linux-terminal-and-file-system.md) | [অডিও স্ক্রিপ্ট](03-linux-from-zero/lesson-02-audio-script.txt)
 - **Lesson 03:** [CPU, RAM, Multitasking এবং মোবাইল বা পিসি হ্যাং হয় কেন?](04-processes-and-memory/lesson-03-ram-cpu-multitasking-and-why-phones-hang.md) | [অডিও স্ক্রিপ্ট](04-processes-and-memory/lesson-03-audio-script.txt)
 - **Lesson 04:** [Linux Permissions (`chmod`, `sudo`) ও Shell Scripting](05-permissions-and-shell-automation/lesson-04-linux-permissions-chmod-and-shell-scripts.md) | [অডিও স্ক্রিপ্ট](05-permissions-and-shell-automation/lesson-04-audio-script.txt)
+- **Lesson 05:** [HDD বনাম SSD, Boot Process ও Virtual Machines](06-storage-and-virtualization/lesson-05-ssd-vs-hdd-boot-process-and-virtual-machines.md) | [অডিও স্ক্রিপ্ট](06-storage-and-virtualization/lesson-05-audio-script.txt)
