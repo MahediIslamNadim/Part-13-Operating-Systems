@@ -1,6 +1,6 @@
 # Part 13: Operating Systems (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Operating System`, `Linux Terminal`, `File System`, `CPU`, `RAM`, `Permissions`, `Shell Scripting`, `SSD & Boot Process`, এবং `Linux VPS, SSH & systemd` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Operating System`, `Linux Terminal`, `File System`, `CPU`, `RAM`, `Permissions`, `Shell Scripting`, `SSD & Boot Process`, `Linux VPS, SSH & systemd`, এবং `Processes, Threads, Deadlock & Containers` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -10,3 +10,4 @@
 - **Lesson 04:** [Linux Permissions (`chmod`, `sudo`) ও Shell Scripting](05-permissions-and-shell-automation/lesson-04-linux-permissions-chmod-and-shell-scripts.md) | [অডিও স্ক্রিপ্ট](05-permissions-and-shell-automation/lesson-04-audio-script.txt)
 - **Lesson 05:** [HDD বনাম SSD, Boot Process ও Virtual Machines](06-storage-and-virtualization/lesson-05-ssd-vs-hdd-boot-process-and-virtual-machines.md) | [অডিও স্ক্রিপ্ট](06-storage-and-virtualization/lesson-05-audio-script.txt)
 - **Lesson 06:** [Linux VPS, SSH ও systemd (২৪/৭ সার্ভার)](07-servers-systemd-and-ssh/lesson-06-linux-vps-ssh-systemd-and-background-services.md) | [অডিও স্ক্রিপ্ট](07-servers-systemd-and-ssh/lesson-06-audio-script.txt)
+- **Lesson 07:** [Processes, Threads, Deadlock ও Linux Containers](08-concurrency-and-containers/lesson-07-processes-threads-deadlock-and-docker-containers.md) | [অডিও স্ক্রিপ্ট](08-concurrency-and-containers/lesson-07-audio-script.txt)
