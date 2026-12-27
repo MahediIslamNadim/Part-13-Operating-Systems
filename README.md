@@ -1,6 +1,6 @@
 # Part 13: Operating Systems (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Operating System`, `Linux Terminal`, `File System`, `CPU`, `RAM`, `Permissions`, `Shell Scripting`, `SSD & Boot Process`, `Linux VPS, SSH & systemd`, `Processes, Threads, Deadlock & Containers`, `Linux Monitoring, Logs, Cron Jobs & 3-2-1 Backups`, `Linux Kernel, Virtual Memory, Swap & Nginx Reverse Proxy`, এবং `Linux Firewall (UFW), Filesystems (ext4/ZFS), RAID & Zero-Downtime Operations` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় `Operating System`, `Linux Terminal`, `File System`, `CPU`, `RAM`, `Permissions`, `Shell Scripting`, `SSD & Boot Process`, `Linux VPS, SSH & systemd`, `Processes, Threads, Deadlock & Containers`, `Linux Monitoring, Logs, Cron Jobs & 3-2-1 Backups`, `Linux Kernel, Virtual Memory, Swap & Nginx Reverse Proxy`, `Linux Firewall (UFW), Filesystems (ext4/ZFS), RAID & Zero-Downtime Operations`, এবং `Linux Namespaces, cgroups, eBPF & Kernel Observability` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -14,3 +14,4 @@
 - **Lesson 08:** [Linux Monitoring (`htop`), System Logs (`journalctl`), Cron Jobs ও 3-2-1 Backup](09-linux-monitoring-logs-and-backups/lesson-08-linux-logs-cron-jobs-resource-monitoring-and-3-2-1-backups.md) | [অডিও স্ক্রিপ্ট](09-linux-monitoring-logs-and-backups/lesson-08-audio-script.txt)
 - **Lesson 09:** [Linux Kernel, Virtual Memory, Swap ও Nginx Reverse Proxy](10-networking-filesystems-and-kernel/lesson-09-linux-kernel-virtual-memory-swap-and-nginx-reverse-proxy.md) | [অডিও স্ক্রিপ্ট](10-networking-filesystems-and-kernel/lesson-09-audio-script.txt)
 - **Lesson 10:** [Linux Firewall (UFW/iptables), Filesystems (ext4/ZFS), RAID ও Zero-Downtime সার্ভার অপারেশন](11-linux-firewalls-storage-and-high-availability/lesson-10-linux-networking-ufw-filesystems-raid-and-zero-downtime-ops.md) | [অডিও স্ক্রিপ্ট](11-linux-firewalls-storage-and-high-availability/lesson-10-audio-script.txt)
+- **Lesson 11:** [Linux Namespaces, cgroups, eBPF ও Kernel Observability — আধুনিক ক্লাউড ও কন্টেইনারের ভেতরের জাদু](12-ebpf-cgroups-namespaces-and-kernel-observability/lesson-11-linux-namespaces-cgroups-ebpf-and-kernel-observability.md) | [অডিও স্ক্রিপ্ট](12-ebpf-cgroups-namespaces-and-kernel-observability/lesson-11-audio-script.txt)
